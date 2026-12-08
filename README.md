@@ -87,13 +87,16 @@ Areas I aim to explore and document include:
 ---
 
 
+
+---
+
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=miSSkSambo&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=miSSkSambo&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=miSSkSambo&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=miSSkSambo&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=miSSkSambo&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=miSSkSambo&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -101,10 +104,6 @@ Areas I aim to explore and document include:
 
 [![GitHub](https://img.shields.io/badge/GitHub-miSSkSambo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/miSSkSambo)
 
----
-
-<p align="center">
-  "Securing the digital world, one network at a time."
-</p>
+> *"She doesn't just connect networks; she commands systems, breaks barriers, and secures the digital world."*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=miSSkSambo&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
