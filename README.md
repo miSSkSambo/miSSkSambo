@@ -86,20 +86,25 @@ Areas I aim to explore and document include:
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=miSSkSambo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=miSSkSambo\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=miSSkSambo&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=miSSkSambo\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=miSSkSambo&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=miSSkSambo&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=miSSkSambo\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=miSSkSambo&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=miSSkSambo&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/miSSkSambo](https://github.com/miSSkSambo)">     \<img src="[https://img.shields.io/badge/GitHub-miSSkSambo-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-miSSkSambo-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-miSSkSambo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/miSSkSambo)
 
 ---
 
-\<p align="center">   \<i>"Securing the digital world, one network at a time."\</i> \</p>
+<p align="center">
+  "Securing the digital world, one network at a time."
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=miSSkSambo&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=miSSkSambo\&label=PROFILE%20VIEWS\&color=0e75b6\&style=for-the-badge)" /> \</p>
+![Profile Views](https://komarev.com/ghpvc/?username=miSSkSambo&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
